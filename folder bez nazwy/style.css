@@ -1,0 +1,36 @@
+.navbar{
+    margin: 20px;
+}
+.nav-container{
+    display: line;
+    max-width: 1200px;
+    align-items: center;
+    justify-content: space-between;
+
+}
+#logo img{
+    width: 30px;
+    height: auto;
+
+}
+ul,li{
+    display: inline-block;
+    float: right;
+    margin-right: 50px;
+    margin: 20px;
+}
+#logo img{
+    width: 40px;
+}
+section{
+    
+    padding-left: 40%;
+}
+#mapa img{
+    width: 30px;
+    height: auto;
+}
+#kontakt img{
+    width: 30px;
+    height: auto;
+}
